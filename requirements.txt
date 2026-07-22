@@ -34,7 +34,7 @@ six==1.16.0
 sqlalchemy==1.4.31
 stevedore==3.5.0
 tenacity==8.0.1
-tornado==6.1
+tornado==6.5.7
 tqdm==4.62.3
 typing-extensions==3.10.0.2
 wcwidth==0.2.5
